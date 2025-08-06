@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>505th Regiment - Deployment Log</title>
+    <style>
+        body { font-family: sans-serif; background-color: #121212; color: #f0f0f0; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+        .container { background-color: #1e1e1e; padding: 2em 3em; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.5); width: 100%; max-width: 600px; }
+        h1 { color: #f9c23c; text-align: center; }
+        label { display: block; margin-top: 1.5em; margin-bottom: 0.5em; font-weight: bold; }
+        textarea, input { width: 100%; padding: 0.8em; border-radius: 4px; border: 1px solid #444; background-color: #2a2a2a; color: #f0f0f0; box-sizing: border-box; }
+        button { width: 100%; padding: 1em; margin-top: 2em; background-color: #f9c23c; color: #121212; border: none; border-radius: 4px; font-size: 1em; font-weight: bold; cursor: pointer; transition: background-color 0.2s; }
+        button:hover { background-color: #ffd466; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Deployment Log</h1>
+        <form action="https://498867fbab01.ngrok-free.app/webhook-test/receive-deployment-data" method="POST">
+            <label for="summary">Mission Summary:</label>
+            <textarea id="summary" name="mission_summary" rows="10" required></textarea>
+
+            <label for="key">Squad Access Key:</label>
+            <input type="password" id="key" name="secret_key" required>
+
+            <button type="submit">Submit Log</button>
+        </form>
+    </div>
+</body>
+</html>
